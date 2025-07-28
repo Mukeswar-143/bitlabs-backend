@@ -1,0 +1,140 @@
+23-07-2025_12:17:03.488{UTC}|report-tool|INFO ||o.h.v.i.u.Version|HV000001: Hibernate Validator 6.2.5.Final
+23-07-2025_12:17:03.500{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Starting TalentStreamApplication using Java 17.0.12 on SYMP-WS1040 with PID 14592 (C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts\target\classes started by Mukeswar in C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts)
+23-07-2025_12:17:03.501{UTC}|report-tool|DEBUG||c.t.TalentStreamApplication|Running with Spring Boot v2.7.9, Spring v5.3.25
+23-07-2025_12:17:03.502{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|The following 1 profile is active: "${SPRING_PROFILES_ACTIVE}"
+23-07-2025_12:17:04.563{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+23-07-2025_12:17:04.741{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Finished Spring Data repository scanning in 163 ms. Found 28 JPA repository interfaces.
+23-07-2025_12:17:05.457{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat initialized with port(s): 8081 (http)
+23-07-2025_12:17:05.467{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Initializing ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:17:05.468{UTC}|report-tool|INFO ||o.a.c.c.StandardService|Starting service [Tomcat]
+23-07-2025_12:17:05.469{UTC}|report-tool|INFO ||o.a.c.c.StandardEngine|Starting Servlet engine: [Apache Tomcat/9.0.71]
+23-07-2025_12:17:05.644{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring embedded WebApplicationContext
+23-07-2025_12:17:05.644{UTC}|report-tool|INFO ||o.s.b.w.s.c.ServletWebServerApplicationContext|Root WebApplicationContext: initialization completed in 2084 ms
+23-07-2025_12:17:05.855{UTC}|report-tool|INFO ||o.h.j.i.u.LogHelper|HHH000204: Processing PersistenceUnitInfo [name: default]
+23-07-2025_12:17:05.920{UTC}|report-tool|INFO ||o.h.Version|HHH000412: Hibernate ORM core version 5.6.15.Final
+23-07-2025_12:17:06.089{UTC}|report-tool|INFO ||o.h.a.c.Version|HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+23-07-2025_12:17:06.220{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Starting...
+23-07-2025_12:17:06.796{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Start completed.
+23-07-2025_12:17:06.818{UTC}|report-tool|INFO ||o.h.d.Dialect|HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+23-07-2025_12:17:11.979{UTC}|report-tool|INFO ||o.h.e.t.j.p.i.JtaPlatformInitiator|HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+23-07-2025_12:17:11.988{UTC}|report-tool|INFO ||o.s.o.j.LocalContainerEntityManagerFactoryBean|Initialized JPA EntityManagerFactory for persistence unit 'default'
+23-07-2025_12:17:12.389{UTC}|report-tool|DEBUG||c.t.f.JwtRequestFilter|Filter 'jwtRequestFilter' configured for use
+23-07-2025_12:17:12.432{UTC}|report-tool|WARN ||o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration|spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+23-07-2025_12:17:12.827{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|ApplicantProfileController initialized
+23-07-2025_12:17:13.149{UTC}|report-tool|INFO ||c.t.c.GeminiController|GeminiController initialized successfully
+23-07-2025_12:17:13.743{UTC}|report-tool|INFO ||o.s.s.w.DefaultSecurityFilterChain|Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4a6c33a0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@37b0a724, org.springframework.security.web.context.SecurityContextPersistenceFilter@1285ec6, org.springframework.security.web.header.HeaderWriterFilter@61563a91, org.springframework.security.web.authentication.logout.LogoutFilter@57ab7b32, com.talentstream.filter.JwtRequestFilter@444fbd13, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@12fbc568, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@42fe9099, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@36d1ac55, org.springframework.security.web.session.SessionManagementFilter@7eeabaf3, org.springframework.security.web.access.ExceptionTranslationFilter@19a2b224, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5926f291]
+23-07-2025_12:17:13.925{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Starting ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:17:13.951{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat started on port(s): 8081 (http) with context path ''
+23-07-2025_12:17:14.728{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Started TalentStreamApplication in 11.63 seconds (JVM running for 12.286)
+23-07-2025_12:17:14.811{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring DispatcherServlet 'dispatcherServlet'
+23-07-2025_12:17:14.812{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Initializing Servlet 'dispatcherServlet'
+23-07-2025_12:17:14.813{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Completed initialization in 1 ms
+23-07-2025_12:17:50.621{UTC}|report-tool|INFO ||c.t.c.ApplicantProfileController|Attempting to login with email: mukeswarvasana143@gmail.com
+23-07-2025_12:17:50.621{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|Handling Google Sign-In for email: mukeswarvasana143@gmail.com
+23-07-2025_12:17:50.746{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|Google Sign-In successful for: mukeswarvasana143@gmail.com
+23-07-2025_12:18:30.974{UTC}|report-tool|WARN ||o.s.w.s.m.s.DefaultHandlerExceptionResolver|Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' not supported]
+23-07-2025_12:18:37.072{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Request received to get alert with ID 41
+23-07-2025_12:18:37.171{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Retrieved alert successfully for ID 41
+23-07-2025_12:19:05.796{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Request received to get alert with ID 42
+23-07-2025_12:19:05.887{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Retrieved alert successfully for ID 42
+23-07-2025_12:21:44.715{UTC}|report-tool|INFO ||o.h.v.i.u.Version|HV000001: Hibernate Validator 6.2.5.Final
+23-07-2025_12:21:44.738{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Starting TalentStreamApplication using Java 17.0.12 on SYMP-WS1040 with PID 680 (C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts\target\classes started by Mukeswar in C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts)
+23-07-2025_12:21:44.739{UTC}|report-tool|DEBUG||c.t.TalentStreamApplication|Running with Spring Boot v2.7.9, Spring v5.3.25
+23-07-2025_12:21:44.739{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|The following 1 profile is active: "${SPRING_PROFILES_ACTIVE}"
+23-07-2025_12:21:45.762{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+23-07-2025_12:21:45.927{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Finished Spring Data repository scanning in 152 ms. Found 28 JPA repository interfaces.
+23-07-2025_12:21:46.613{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat initialized with port(s): 8081 (http)
+23-07-2025_12:21:46.624{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Initializing ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:21:46.624{UTC}|report-tool|INFO ||o.a.c.c.StandardService|Starting service [Tomcat]
+23-07-2025_12:21:46.625{UTC}|report-tool|INFO ||o.a.c.c.StandardEngine|Starting Servlet engine: [Apache Tomcat/9.0.71]
+23-07-2025_12:21:46.804{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring embedded WebApplicationContext
+23-07-2025_12:21:46.805{UTC}|report-tool|INFO ||o.s.b.w.s.c.ServletWebServerApplicationContext|Root WebApplicationContext: initialization completed in 2012 ms
+23-07-2025_12:21:46.991{UTC}|report-tool|INFO ||o.h.j.i.u.LogHelper|HHH000204: Processing PersistenceUnitInfo [name: default]
+23-07-2025_12:21:47.052{UTC}|report-tool|INFO ||o.h.Version|HHH000412: Hibernate ORM core version 5.6.15.Final
+23-07-2025_12:21:47.234{UTC}|report-tool|INFO ||o.h.a.c.Version|HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+23-07-2025_12:21:47.342{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Starting...
+23-07-2025_12:21:47.926{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Start completed.
+23-07-2025_12:21:47.944{UTC}|report-tool|INFO ||o.h.d.Dialect|HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+23-07-2025_12:21:53.055{UTC}|report-tool|INFO ||o.h.e.t.j.p.i.JtaPlatformInitiator|HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+23-07-2025_12:21:53.066{UTC}|report-tool|INFO ||o.s.o.j.LocalContainerEntityManagerFactoryBean|Initialized JPA EntityManagerFactory for persistence unit 'default'
+23-07-2025_12:21:53.505{UTC}|report-tool|DEBUG||c.t.f.JwtRequestFilter|Filter 'jwtRequestFilter' configured for use
+23-07-2025_12:21:53.548{UTC}|report-tool|WARN ||o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration|spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+23-07-2025_12:21:53.938{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|ApplicantProfileController initialized
+23-07-2025_12:21:54.252{UTC}|report-tool|INFO ||c.t.c.GeminiController|GeminiController initialized successfully
+23-07-2025_12:21:54.856{UTC}|report-tool|INFO ||o.s.s.w.DefaultSecurityFilterChain|Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5926f291, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5f0c04d2, org.springframework.security.web.context.SecurityContextPersistenceFilter@43d00636, org.springframework.security.web.header.HeaderWriterFilter@68fd0fba, org.springframework.security.web.authentication.logout.LogoutFilter@3d2be0df, com.talentstream.filter.JwtRequestFilter@6bf2ecbb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2a01c55, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6f5ae4e1, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4ff1f872, org.springframework.security.web.session.SessionManagementFilter@62036b05, org.springframework.security.web.access.ExceptionTranslationFilter@349e166, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@27449f65]
+23-07-2025_12:21:55.045{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Starting ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:21:55.064{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat started on port(s): 8081 (http) with context path ''
+23-07-2025_12:21:55.856{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Started TalentStreamApplication in 11.536 seconds (JVM running for 12.16)
+23-07-2025_12:21:55.930{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring DispatcherServlet 'dispatcherServlet'
+23-07-2025_12:21:55.930{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Initializing Servlet 'dispatcherServlet'
+23-07-2025_12:21:55.932{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Completed initialization in 1 ms
+23-07-2025_12:22:05.900{UTC}|report-tool|WARN ||o.s.w.s.m.s.DefaultHandlerExceptionResolver|Resolved [org.springframework.web.bind.MissingPathVariableException: Required URI template variable 'alertsId' for method parameter type long is not present]
+23-07-2025_12:22:35.061{UTC}|report-tool|INFO ||o.h.v.i.u.Version|HV000001: Hibernate Validator 6.2.5.Final
+23-07-2025_12:22:35.087{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Starting TalentStreamApplication using Java 17.0.12 on SYMP-WS1040 with PID 14608 (C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts\target\classes started by Mukeswar in C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts)
+23-07-2025_12:22:35.089{UTC}|report-tool|DEBUG||c.t.TalentStreamApplication|Running with Spring Boot v2.7.9, Spring v5.3.25
+23-07-2025_12:22:35.090{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|The following 1 profile is active: "${SPRING_PROFILES_ACTIVE}"
+23-07-2025_12:22:36.126{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+23-07-2025_12:22:36.290{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Finished Spring Data repository scanning in 151 ms. Found 28 JPA repository interfaces.
+23-07-2025_12:22:36.954{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat initialized with port(s): 8081 (http)
+23-07-2025_12:22:36.964{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Initializing ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:22:36.965{UTC}|report-tool|INFO ||o.a.c.c.StandardService|Starting service [Tomcat]
+23-07-2025_12:22:36.966{UTC}|report-tool|INFO ||o.a.c.c.StandardEngine|Starting Servlet engine: [Apache Tomcat/9.0.71]
+23-07-2025_12:22:37.139{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring embedded WebApplicationContext
+23-07-2025_12:22:37.139{UTC}|report-tool|INFO ||o.s.b.w.s.c.ServletWebServerApplicationContext|Root WebApplicationContext: initialization completed in 1979 ms
+23-07-2025_12:22:37.325{UTC}|report-tool|INFO ||o.h.j.i.u.LogHelper|HHH000204: Processing PersistenceUnitInfo [name: default]
+23-07-2025_12:22:37.419{UTC}|report-tool|INFO ||o.h.Version|HHH000412: Hibernate ORM core version 5.6.15.Final
+23-07-2025_12:22:37.604{UTC}|report-tool|INFO ||o.h.a.c.Version|HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+23-07-2025_12:22:37.717{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Starting...
+23-07-2025_12:22:38.227{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Start completed.
+23-07-2025_12:22:38.242{UTC}|report-tool|INFO ||o.h.d.Dialect|HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+23-07-2025_12:22:43.341{UTC}|report-tool|INFO ||o.h.e.t.j.p.i.JtaPlatformInitiator|HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+23-07-2025_12:22:43.354{UTC}|report-tool|INFO ||o.s.o.j.LocalContainerEntityManagerFactoryBean|Initialized JPA EntityManagerFactory for persistence unit 'default'
+23-07-2025_12:22:43.828{UTC}|report-tool|DEBUG||c.t.f.JwtRequestFilter|Filter 'jwtRequestFilter' configured for use
+23-07-2025_12:22:43.868{UTC}|report-tool|WARN ||o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration|spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+23-07-2025_12:22:44.259{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|ApplicantProfileController initialized
+23-07-2025_12:22:44.570{UTC}|report-tool|INFO ||c.t.c.GeminiController|GeminiController initialized successfully
+23-07-2025_12:22:45.209{UTC}|report-tool|INFO ||o.s.s.w.DefaultSecurityFilterChain|Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2df05bd1, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6d821475, org.springframework.security.web.context.SecurityContextPersistenceFilter@7caa5387, org.springframework.security.web.header.HeaderWriterFilter@5632bed3, org.springframework.security.web.authentication.logout.LogoutFilter@1a35343e, com.talentstream.filter.JwtRequestFilter@5955568, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6f5ae4e1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3dd2a70d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@588b2d7a, org.springframework.security.web.session.SessionManagementFilter@2a01c55, org.springframework.security.web.access.ExceptionTranslationFilter@18a421ea, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3841e77a]
+23-07-2025_12:22:45.402{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Starting ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:22:45.424{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat started on port(s): 8081 (http) with context path ''
+23-07-2025_12:22:46.260{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Started TalentStreamApplication in 11.584 seconds (JVM running for 12.182)
+23-07-2025_12:22:46.346{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring DispatcherServlet 'dispatcherServlet'
+23-07-2025_12:22:46.347{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Initializing Servlet 'dispatcherServlet'
+23-07-2025_12:22:46.348{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Completed initialization in 1 ms
+23-07-2025_12:22:51.363{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Request received to get alert with ID 42
+23-07-2025_12:22:51.470{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Retrieved alert successfully for ID 42
+23-07-2025_12:22:57.951{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Request received to get alert with ID 43
+23-07-2025_12:22:58.041{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Retrieved alert successfully for ID 43
+23-07-2025_12:59:47.851{UTC}|report-tool|INFO ||o.h.v.i.u.Version|HV000001: Hibernate Validator 6.2.5.Final
+23-07-2025_12:59:47.872{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Starting TalentStreamApplication using Java 17.0.12 on SYMP-WS1040 with PID 13812 (C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts\target\classes started by Mukeswar in C:\Users\Mukeswar\Downloads\TalentStreamBE-job-alerts\TalentStreamBE-job-alerts)
+23-07-2025_12:59:47.873{UTC}|report-tool|DEBUG||c.t.TalentStreamApplication|Running with Spring Boot v2.7.9, Spring v5.3.25
+23-07-2025_12:59:47.873{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|The following 1 profile is active: "${SPRING_PROFILES_ACTIVE}"
+23-07-2025_12:59:48.962{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+23-07-2025_12:59:49.115{UTC}|report-tool|INFO ||o.s.d.r.c.RepositoryConfigurationDelegate|Finished Spring Data repository scanning in 144 ms. Found 28 JPA repository interfaces.
+23-07-2025_12:59:49.802{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat initialized with port(s): 8081 (http)
+23-07-2025_12:59:49.812{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Initializing ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:59:49.813{UTC}|report-tool|INFO ||o.a.c.c.StandardService|Starting service [Tomcat]
+23-07-2025_12:59:49.813{UTC}|report-tool|INFO ||o.a.c.c.StandardEngine|Starting Servlet engine: [Apache Tomcat/9.0.71]
+23-07-2025_12:59:49.992{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring embedded WebApplicationContext
+23-07-2025_12:59:49.992{UTC}|report-tool|INFO ||o.s.b.w.s.c.ServletWebServerApplicationContext|Root WebApplicationContext: initialization completed in 2062 ms
+23-07-2025_12:59:50.196{UTC}|report-tool|INFO ||o.h.j.i.u.LogHelper|HHH000204: Processing PersistenceUnitInfo [name: default]
+23-07-2025_12:59:50.318{UTC}|report-tool|INFO ||o.h.Version|HHH000412: Hibernate ORM core version 5.6.15.Final
+23-07-2025_12:59:50.511{UTC}|report-tool|INFO ||o.h.a.c.Version|HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+23-07-2025_12:59:50.619{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Starting...
+23-07-2025_12:59:51.154{UTC}|report-tool|INFO ||c.z.h.HikariDataSource|HikariPool-1 - Start completed.
+23-07-2025_12:59:51.173{UTC}|report-tool|INFO ||o.h.d.Dialect|HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+23-07-2025_12:59:56.269{UTC}|report-tool|INFO ||o.h.e.t.j.p.i.JtaPlatformInitiator|HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+23-07-2025_12:59:56.277{UTC}|report-tool|INFO ||o.s.o.j.LocalContainerEntityManagerFactoryBean|Initialized JPA EntityManagerFactory for persistence unit 'default'
+23-07-2025_12:59:56.701{UTC}|report-tool|DEBUG||c.t.f.JwtRequestFilter|Filter 'jwtRequestFilter' configured for use
+23-07-2025_12:59:56.738{UTC}|report-tool|WARN ||o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration|spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+23-07-2025_12:59:57.165{UTC}|report-tool|DEBUG||c.t.c.ApplicantProfileController|ApplicantProfileController initialized
+23-07-2025_12:59:57.461{UTC}|report-tool|INFO ||c.t.c.GeminiController|GeminiController initialized successfully
+23-07-2025_12:59:58.079{UTC}|report-tool|INFO ||o.s.s.w.DefaultSecurityFilterChain|Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5b71ccf2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3c2406dd, org.springframework.security.web.context.SecurityContextPersistenceFilter@7310bc90, org.springframework.security.web.header.HeaderWriterFilter@267093ea, org.springframework.security.web.authentication.logout.LogoutFilter@6a0ca728, com.talentstream.filter.JwtRequestFilter@c2ddfeb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@18247d9b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@61563a91, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@23e0ef68, org.springframework.security.web.session.SessionManagementFilter@4bdec54, org.springframework.security.web.access.ExceptionTranslationFilter@75edfe9a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@b0bd567]
+23-07-2025_12:59:58.263{UTC}|report-tool|INFO ||o.a.c.h.Http11NioProtocol|Starting ProtocolHandler ["http-nio-8081"]
+23-07-2025_12:59:58.288{UTC}|report-tool|INFO ||o.s.b.w.e.t.TomcatWebServer|Tomcat started on port(s): 8081 (http) with context path ''
+23-07-2025_12:59:59.040{UTC}|report-tool|INFO ||c.t.TalentStreamApplication|Started TalentStreamApplication in 11.571 seconds (JVM running for 12.196)
+23-07-2025_12:59:59.125{UTC}|report-tool|INFO ||o.a.c.c.C.[.[.[/]|Initializing Spring DispatcherServlet 'dispatcherServlet'
+23-07-2025_12:59:59.125{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Initializing Servlet 'dispatcherServlet'
+23-07-2025_12:59:59.126{UTC}|report-tool|INFO ||o.s.w.s.DispatcherServlet|Completed initialization in 1 ms
+23-07-2025_13:00:18.374{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Request received to delete alert with ID 41
+23-07-2025_13:00:18.588{UTC}|report-tool|INFO ||c.t.c.ApplyJobController|Deleted alert successfully for ID 41
+23-07-2025_13:36:00.025{UTC}|report-tool|WARN ||c.z.h.p.HikariPool|HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m8s724ms637µs400ns).
